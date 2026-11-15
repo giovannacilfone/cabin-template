@@ -1,8 +1,14 @@
 # Template de landing para cabañas
 
+![Inicio](docs/inicio.jpg)
+
 Landing de una página para alojamientos de montaña, hecha con **Vite + React**. Es solo front: no tiene servidor ni base de datos, y se publica como sitio estático.
 
 Todo lo que cambia entre un cliente y otro (textos, fotos, precios, contacto y colores) vive en un único archivo: [`src/config/site.js`](src/config/site.js). Los componentes no hace falta tocarlos.
+
+| Cabañas | Galería | Contacto |
+| --- | --- | --- |
+| ![Cabañas](docs/cabanas.jpg) | ![Galería](docs/galeria.jpg) | ![Contacto](docs/contacto.jpg) |
 
 ## Comandos
 
