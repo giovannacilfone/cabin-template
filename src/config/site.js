@@ -12,9 +12,9 @@ export const site = {
   },
 
   contact: {
-    whatsapp: '5491123882616',
-    email: 'reservas@refugioalerces.com',
-    phone: '+54 9 11 2388-2616',
+    whatsapp: '5491173133875',
+    email: 'escapadita.ar@gmail.com',
+    phone: '+54 9 11 7313-3875',
     address: 'San Martín de los Andes, Neuquén',
     instagram: 'https://instagram.com/',
     facebook: 'https://facebook.com/',

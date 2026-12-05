@@ -51,7 +51,7 @@ En `brand.colors`: `bg` (fondo), `surface` (tarjetas), `primary` (azul pizarra d
 
 ### WhatsApp
 
-Va en formato internacional, sin `+`, sin espacios y sin el `0` ni el `15`: `54` + `9` + código de área + número. Ejemplo: `5491123882616`. Ese mismo número se usa en el buscador, el formulario, el botón de cada cabaña y el botón flotante. El campo `phone` es solo el texto que se muestra.
+Va en formato internacional, sin `+`, sin espacios y sin el `0` ni el `15`: `54` + `9` + código de área + número. Ejemplo: `5491173133875`. Ese mismo número se usa en el buscador, el formulario, el botón de cada cabaña y el botón flotante. El campo `phone` es solo el texto que se muestra.
 
 ### Íconos de servicios
 
